@@ -1,3 +1,258 @@
-<html>
-  This is homepage of Yulia Yao From HK
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Yulia Yao — Hong Kong</title>
+
+<!-- EDIT: 1-2 sentence description used by search engines and link previews -->
+<meta name="description" content="Personal homepage of Yulia Yao, based in Hong Kong." />
+<meta name="author" content="Yulia Yao" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Yulia Yao" />
+<meta property="og:description" content="Personal homepage of Yulia Yao, based in Hong Kong." />
+<meta property="og:url" content="https://yr522132314-dev.github.io/" />
+<meta name="twitter:card" content="summary" />
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230f172a'/><text x='50' y='68' font-size='52' font-family='system-ui,sans-serif' font-weight='600' fill='%23ffffff' text-anchor='middle'>Y</text></svg>" />
+
+<style>
+  :root {
+    --bg: #ffffff;
+    --bg-soft: #f6f7f9;
+    --text: #14171f;
+    --text-muted: #5d6472;
+    --border: #e3e6eb;
+    --accent: #2f6feb;
+    --accent-contrast: #ffffff;
+    --shadow: 0 1px 2px rgba(16, 24, 40, .05), 0 12px 28px -12px rgba(16, 24, 40, .12);
+    --radius: 14px;
+    --max: 760px;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial,
+                 "PingFang SC", "Microsoft YaHei", sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+  .site-header { position: sticky; top: 0; z-index: 10;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: saturate(180%) blur(12px); border-bottom: 1px solid var(--border); }
+  .site-header .wrap { display: flex; align-items: center;
+    justify-content: space-between; gap: 16px; min-height: 60px; }
+  .brand { font-weight: 650; letter-spacing: -.01em; color: var(--text); }
+  .nav { display: flex; gap: 4px; }
+  .nav a { color: var(--text-muted); font-size: 14px; padding: 6px 10px; border-radius: 8px; }
+  .nav a:hover { color: var(--text); background: var(--bg-soft); text-decoration: none; }
+  .hero { padding: 72px 0 8px; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 7px;
+    font-size: 13px; color: var(--text-muted); background: var(--bg-soft);
+    border: 1px solid var(--border); border-radius: 999px; padding: 4px 12px; margin-bottom: 22px; }
+  h1 { font-size: clamp(2rem, 6vw, 2.9rem); line-height: 1.15;
+    letter-spacing: -.025em; margin: 0 0 16px; }
+  .lede { font-size: 1.06rem; color: var(--text-muted); max-width: 56ch; margin: 0 0 28px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px;
+    font-size: 14px; font-weight: 550; padding: 10px 18px;
+    border-radius: 10px; border: 1px solid var(--border);
+    color: var(--text); background: var(--bg);
+    transition: transform .15s ease, border-color .15s ease, background .15s ease; }
+  .btn:hover { text-decoration: none; transform: translateY(-1px); border-color: var(--text-muted); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: var(--accent-contrast); }
+  section { padding: 48px 0; }
+  .section-title { font-size: 13px; font-weight: 650;
+    letter-spacing: .09em; text-transform: uppercase;
+    color: var(--text-muted); margin: 0 0 20px; }
+  .prose p { margin: 0 0 14px; } .prose p:last-child { margin-bottom: 0; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
+  .chips li { font-size: 13px; color: var(--text-muted); background: var(--bg-soft);
+    border: 1px solid var(--border); border-radius: 8px; padding: 5px 11px; }
+  .cards { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  @media (min-width: 640px) { .cards { grid-template-columns: 1fr 1fr; } }
+  .card { display: flex; flex-direction: column; gap: 10px;
+    border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 20px; background: var(--bg);
+    transition: border-color .15s ease, transform .15s ease; }
+  .card:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+    transform: translateY(-2px); }
+  .card h3 { margin: 0; font-size: 1rem; letter-spacing: -.01em; }
+  .card p { margin: 0; font-size: 14.5px; color: var(--text-muted); flex: 1; }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0; list-style: none; }
+  .meta li { font-size: 12px; color: var(--text-muted);
+    border: 1px solid var(--border); border-radius: 6px; padding: 2px 8px; }
+  .card-links { display: flex; gap: 14px; font-size: 14px; padding-top: 2px; }
+  .contact-list { list-style: none; margin: 0; padding: 0;
+    border-top: 1px solid var(--border); }
+  .contact-list li { display: flex; flex-wrap: wrap;
+    gap: 4px 12px; align-items: baseline; padding: 14px 0;
+    border-bottom: 1px solid var(--border); font-size: 15px; }
+  .contact-list .label { min-width: 100px; font-size: 13px;
+    color: var(--text-muted); text-transform: uppercase; letter-spacing: .06em; }
+  .site-footer { margin-top: 32px; padding: 28px 0 48px;
+    border-top: 1px solid var(--border); color: var(--text-muted);
+    font-size: 13px; display: flex; flex-wrap: wrap;
+    gap: 8px 16px; justify-content: space-between; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">Yulia Yao</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Based in Hong Kong</p>
+      <h1>Hi, I'm Yulia Yao.</h1>
+      <!-- EDIT: Replace with your own one- or two-sentence introduction -->
+      <p class="lede">
+        I build things for the web. This is where I collect what I'm working on,
+        what I've learned, and how to reach me.
+      </p>
+      <div class="actions">
+        <!-- EDIT: Replace href with your GitHub profile URL -->
+        <a class="btn btn-primary" href="https://github.com/yr522132314-dev">GitHub</a>
+        <!-- EDIT: Replace with mailto:you@example.com -->
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <h2 class="section-title" id="about-title">About</h2>
+      <div class="prose">
+        <!-- EDIT: Two short paragraphs work best — who you are, then what you're focused on -->
+        <p>
+          I'm a developer based in Hong Kong. I enjoy turning rough ideas into working
+          software: small tools, clean interfaces, and the unglamorous glue code that
+          makes everything hold together.
+        </p>
+        <p>
+          Right now I'm focused on <strong>[[what you're currently working on]]</strong>.
+          Outside of code I'm usually reading, walking around the city, or
+          <strong>[[one personal detail]]</strong>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" aria-labelledby="skills-title">
+    <div class="wrap">
+      <h2 class="section-title" id="skills-title">Toolkit</h2>
+      <!-- EDIT: Keep only the ones you actually use, 6-12 reads best -->
+      <ul class="chips">
+        <li>JavaScript</li>
+        <li>TypeScript</li>
+        <li>Python</li>
+        <li>HTML &amp; CSS</li>
+        <li>Node.js</li>
+        <li>Git</li>
+        <li>REST APIs</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects" aria-labelledby="projects-title">
+    <div class="wrap">
+      <h2 class="section-title" id="projects-title">Selected projects</h2>
+      <div class="cards">
+
+        <!-- EDIT: Duplicate this &lt;article&gt; block for each project -->
+        <article class="card">
+          <h3>Project name</h3>
+          <p>
+            One sentence on the problem it solves, and one on what you actually built.
+          </p>
+          <ul class="meta">
+            <li>JavaScript</li>
+            <li>Node.js</li>
+          </ul>
+          <div class="card-links">
+            <a href="#">Source</a>
+            <a href="#">Live demo</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Project name</h3>
+          <p>
+            One sentence on the problem it solves, and one on what you actually built.
+          </p>
+          <ul class="meta">
+            <li>Python</li>
+          </ul>
+          <div class="card-links">
+            <a href="#">Source</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Project name</h3>
+          <p>
+            One sentence on the problem it solves, and one on what you actually built.
+          </p>
+          <ul class="meta">
+            <li>HTML</li>
+            <li>CSS</li>
+          </ul>
+          <div class="card-links">
+            <a href="#">Source</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 class="section-title" id="contact-title">Contact</h2>
+      <ul class="contact-list">
+        <li>
+          <span class="label">Email</span>
+          <!-- EDIT: replace with your real address in both places -->
+          <a href="mailto:you@example.com">you@example.com</a>
+        </li>
+        <li>
+          <span class="label">GitHub</span>
+          <a href="https://github.com/yr522132314-dev">github.com/yr522132314-dev</a>
+        </li>
+        <li>
+          <span class="label">LinkedIn</span>
+          <!-- EDIT: or delete this whole &lt;li&gt; if you don't use it -->
+          <a href="#">Add your LinkedIn URL</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer wrap">
+  <span>&copy; <span id="year">2026</span> Yulia Yao</span>
+  <span>Built as a single static page · Hosted on GitHub Pages</span>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
 </html>
